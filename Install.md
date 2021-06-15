@@ -1,9 +1,15 @@
 **Pre-requisites:**
+
 PHP7.2 >
+
 MySQL
+
 LDAP Enabled (If using Active Directory)
+
 PHPMail Enabled
+
 Apache / Nginx
+
 Curl
 
 **Installation:**
