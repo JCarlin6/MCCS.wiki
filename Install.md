@@ -13,13 +13,17 @@ Apache / Nginx
 Curl
 
 **Installation:**
+
 Copy or clone contents to web directory
+
 Navigate to the /Setup/ Directory from web browser
    - Ensure PHP Mailer & LDAP is setup and enabled in PHP (LDAP if using Active Directory)
 Go through setup as instructed on webpage(s)
 
 **Post Installation:**
+
 Remove Setup Directory
+
 Create Crontab for Mailer:
    - Example: * * * * * curl localhost/server_side/MinuteMail.php
        - All mail is sent to a queue which is then sent from the above script location disabling this will prevent any mail generated from the system from going outbound.
